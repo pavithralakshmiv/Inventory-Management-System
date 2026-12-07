@@ -9,7 +9,7 @@ Classic desktop-style inventory software: Java 21, Spring Boot 3, Spring Data JP
    - Windows PowerShell: `$env:DB_USERNAME="root"; $env:DB_PASSWORD="yourpassword"`
    - or edit `src/main/resources/application.properties`.
 3. Start: `mvn spring-boot:run`
-4. Open http://localhost:8080
+4. Open http://localhost:8080 
 
 The database `inventory_management_db` is created automatically; `schema.sql` creates the 16 tables and `data.sql` adds sample categories, suppliers, customers and products. The same script is in `database/inventory_management_db.sql` if you prefer to run it manually in MySQL Workbench.
 
